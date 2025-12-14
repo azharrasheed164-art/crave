@@ -1,0 +1,7 @@
+{
+  "name": "Crave & Bake",
+  "description": "A modern, appetizing bakery and fast food website featuring a dynamic menu with category filtering, special deals, and a responsive design.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
